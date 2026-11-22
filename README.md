@@ -42,9 +42,10 @@ O repositório é [PyLadies-Lisboa/website](https://github.com/PyLadies-Lisboa/w
 site é servido pelo **GitHub Pages** a partir do ramo `main` (Settings → Pages → *Deploy from
 a branch* → `main` / raiz).
 
-O DNS de `lisboa.pyladies.com` é da PyLadies global: a equipa *Tech + Infra* tem de criar um
-registo `CNAME lisboa → pyladies-lisboa.github.io` (ver `PEDIDO-REPOSITORIO.md`). Até lá, o site
-fica em <https://pyladies-lisboa.github.io/website/>.
+O domínio `lisboa.pyladies.com` é da PyLadies global e só pode ser usado por repositórios da
+organização `pyladies` no GitHub. Pedimos um repositório `pyladies/pyladies-lisboa-website` em
+[pyladies/chapter-websites#58](https://github.com/pyladies/chapter-websites/issues/58); quando
+existir, o site passa para lá. Até lá, fica em <https://pyladies-lisboa.github.io/website/>.
 
 **Só depois** de o DNS estar criado: Settings → Pages → *Custom domain* → `lisboa.pyladies.com`
 (o GitHub cria o ficheiro `CNAME`) e ativar *Enforce HTTPS*. Se o `CNAME` for adicionado antes,
